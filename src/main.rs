@@ -1,4 +1,3 @@
-use core::error;
 use std::cmp::Ordering;
 use std::io;
 
